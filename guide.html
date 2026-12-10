@@ -18,7 +18,7 @@
 </head>
 <body>
     <nav>
-    | <a href="index.html">Home</a> | <a href="guide.html">Guide</a> | <a href="gallery.html">Gallery</a> | <a href="gallery-auto.html">Better Gallery</a> |
+    | <a class="navselect" href="index.html">Home</a> | <a class="navselect" href="guide.html">Guide</a> | <a class="navselect" href="gallery.html">Gallery</a> | <a class="navselect" href="gallery-auto.html">Better Gallery</a> |
 </nav>
     
 
@@ -28,11 +28,11 @@
   <nav aria-label="Guide sections">
     <ul>
     
-      <li><a href="#is-tech-literacy-dying">Is tech literacy dying?</a></li>
+      <li><a href="#is-digital-literacy-dying">Is digital literacy dying?</a></li>
     
-      <li><a href="#defining-text-literacy">Defining text literacy</a></li>
+      <li><a href="#the-kids-are-getting-stupider">The Kids are Getting Stupider</a></li>
     
-      <li><a href="#why-the-walled-garden">Why, The Walled Garden</a></li>
+      <li><a href="#the-kids-arent-getting-stupider">The Kids Aren&#39;t Getting Stupider?</a></li>
     
       <li><a href="#what-a-developer-from-each-decade-knows">What A Developer from Each Decade Knows</a></li>
     
@@ -40,8 +40,8 @@
   </nav>
 
   
-  <section id="is-tech-literacy-dying">
-    <h2>Is tech literacy dying?</h2>
+  <section id="is-digital-literacy-dying">
+    <h2>Is digital literacy dying?</h2>
     
     <figure>
       <img src="img/kidtech.jpg" alt="A youth disassembling an Apple Monitor.">
@@ -50,52 +50,49 @@
       
     </figure>
     
-    <p>Section that introduces:</p>
-<ul>
-<li>people having access to technology at younger ages</li>
-<li>the idea that despite this, kids and young adults appear to have less knowledge on how their devices function</li>
-<li>use the file directory example from the article</li>
-</ul>
-<is-land on:visible>
-  <div id="counter" v-scope="{ count: 0 }">
-    <p>Count: <span v-text="count"></span></p>
-    <button @click="count++">+</button>
-    <button @click="count--">-</button>
-  </div>
-  <template data-island>
-    <script type="module">
-      import { createApp } from './js/petite-vue.js'
-      createApp().mount('#counter')
-    </script>
-  </template>
-</is-land>
+    <p>Kids have access to sophisticated technology earlier and earlier in their lives. Whether your first mental image upon hearing this is a toddler thwapping their chubby hands against their iPad screen, or an eleven year old participating in The Hour of Code within their elementary school’s computer lab, you know this to be true. Approximately 51% of children 8 or younger have their own mobile device, including a cellphone or tablet. This is an especially prevalent phenomenon in academic settings. As of 2024, over 38 million Chromebooks are deployed in K-12 schools.</p>
+<p>In 2001, a term was coined to describe the phenomenon of kids who have never known a world without personal computing as a part of their daily lives: The Digital Native. The generation of Digital Natives often includes people born in the early 1980s onwards. These kids witnessed exponential leaps in technology, transitioning from a shared family computer to high speed internet woven into everyday life. However, the Digital Natives described for the purposes of this guide includes Gen Z (born ~1997 to 2012) and Gen Alpha (born ~2013 to now). Youth within these timeframes still saw explosions in consumer technology, but they began their digital lives at a far further point than their Millennial counterparts. Essentially, these Digital Natives had their entire childhoods to explore their computers and phones.</p>
+<p>So why, then, are young adults coming into their computer-based classes not knowing how a folder structure functions? Or how to troubleshoot an error without calling the whole machine broken? It seems odd that the generations where technological functions were a language they learned early lack basic computer skills.
+Is the Digital Native a purely mythical figure? Is it one that existed for a blip of time, before sputtering out into extinction? If so, why?
+Or, if you prefer your hypothetical questions blunt: <strong>are the kids getting stupider?</strong></p>
 
   </section>
   
-  <section id="defining-text-literacy">
-    <h2>Defining text literacy</h2>
+  <section id="the-kids-are-getting-stupider">
+    <h2>The Kids are Getting Stupider</h2>
     
-    <p>Section that goes over:</p>
+    <p>The skills being alluded to previously, the ability to troubleshoot and work with a computer or other device , all fall under the umbrella of “tech literacy”. The International Association for the Evaluation of Educational Achievement, or IEA, puts out a report every five years measuring the digital literacy rates of eighth graders. By IEA’s metrics, digital literacy can be separated into two categories:</p>
 <ul>
-<li>what tech literacy is, definition</li>
-<li>more examples to prove decreased tech literacy rates, more metrics</li>
-<li>bring up numbers under &quot;rates&quot; tag here</li>
+<li>Computer and Information Literacy (CIL)
+<ul>
+<li>“Understanding computer use, gathering information, producing information, and digital communication.”</li>
+<li><em>(For our purposes, CIL is the literacy we want to look into the most.)</em></li>
 </ul>
+</li>
+<li>Computational Thinking (CT)
+<ul>
+<li>“framing solutions to real-world problems in a way that these solutions could be executed by computers…and…implementing and testing solutions using the…reasoning that underpins programming”</li>
+</ul>
+</li>
+</ul>
+<p>The newest version of this report, the International Computer and Information Literacy Study (ICILS), came out in 2023 and showed some concerning trends. For starters, not a single country involved saw an increase of CIL scores. This is despite the fact that the eighth graders involved, more than any other previously tested demographic, had early access to the tools needed to foster the skills being tested. More bafflingly, nearly half of the tested students fell below baseline CIL proficiency. Their computer and information literacy skills were at a rudimentary level.</p>
+<p>If you're a cynic, the title of this section probably gives the CliffsNotes on why you suspect these statistics are the case. The youth are lazy and dumb and simply do not want to learn anything. However —</p>
+<p>In the first section of this guide, I provided the hypothetical of young adults not knowing about folder structures. This example wasn't necessarily an invention. In 2017, astrophysicist Catherine Garland saw an entire class of engineering students struggle with an error on a jet engine simulation program: the program could not find their files. When Garland asked where their project files were saved, she got blank looks and questions. College engineering programs are rigorous, full of intelligent and ambitious young adults with a breadth of knowledge in many fields. It would be strange to assume that this group of people is dumb or somehow intrinsically incapable of learning computational ideas, even basic ones, just because of an arbitrary generational marker.</p>
+<p>Structurally, something is wrong. There's a barrier to digital literacy built directly into the foundation of the technology we use every day.</p>
 
   </section>
   
-  <section id="why-the-walled-garden">
-    <h2>Why, The Walled Garden</h2>
+  <section id="the-kids-arent-getting-stupider">
+    <h2>The Kids Aren&#39;t Getting Stupider?</h2>
     
-    <p>Section that describes:</p>
-<ul>
-<li>What a walled garden is</li>
-<li>What programs/techs use this approach</li>
-<li>A comparison of the customization tools available on older operating systems/programs</li>
-<li>(Include gallery of previous bullet)
-<a href="https://guidebookgallery.org/index/">These images are sourced from GUIdebook, one of the best resources for a glimpse into old operating system designs.</a></li>
-<li>Introduce my personal theory of easy customization GUIs removing the need to learn certain things unless you're in niche circles (i.e. me and a lot of my friends got into coding through sims modding)</li>
-</ul>
+    <p>I’d like to take you back to my childhood for a second. I wasn’t always into the backend of computers and how they function, but I did have two interests that a lot of 10 year olds in 2015 shared: <em>Minecraft</em> and <em>The Sims</em>. <em>Minecraft</em> is a block-based sandbox game where players can mine or otherwise gather materials to build whatever they'd like, and <em>The Sims</em> is a life simulation game, allowing players to create characters and have them lead whatever sort of life they want. What do these games have to do with anything? Well, even though both of these games are sandboxes (to varying degrees), I and many others my age wanted more options. More customization, more blocks, more clothes, you name it. Luckily, these two games shared another common attribute: lively modding communities. Installing mods had a, in retrospect, pretty small hurdle to go through. They required a user to go outside of the game to find them in the first place, and to drop files into the appropriate directories. If something didn't go quite right in those steps, then, troubleshooting would be necessary if you <em>really</em> wanted that new chair set in your game. And if you couldn't find something quite to your tastes? Well, then, you could always go into a downloaded file and change a few values here and there. Me and a few of my friends got our starts in computer science from doing stuff like this. Again, its rudimentary stuff knowing what we know now, but we saw a <strong>need</strong> to do it, and we knew it was <strong>possible</strong>.
+Those are the two aspects I feel the need to bring attention to: need and possibility.</p>
+<p>Here's a potentially rage-inducing little question: why should anyone learn digital literacy if they don't <em>have to</em>?</p>
+<p>If you're in the tech space, your immediate argument may be: &quot;Well, obviously, everybody has to learn digital literacy.&quot; With the omnipresence of digital literacy, yes, this seems to be a forgone conclusion. However, let's return to the file directory example. Every Microsoft 365 product, including PowerPoint and Office, has built-in OneDrive integration. By default, these programs - which are incredibly common tools to use in doing school assignments - save to the cloud. A casual user may never be required to interact with a file structure. They're still using a digital program, but that specific function is handled for them. They thus never learn it.</p>
+<p>Take the video game modding example from earlier, too. Even as recently as eleven years ago, a young gamer wanting to download a mod would go online and download a zipped directory straight from a blue &quot;Click Here!&quot; link. Dangerous? Maybe. Nowadays, programs like CurseForge exist, where the player simply browses for whatever mod strikes their fancy and clicks a button for an auto-install directly into the relevant game's Mods directory. Who needs to learn how to troubleshoot your mods if a program does it for you? Why would you bother learning how to tweak some internal values when you can just search for something better fitting what you want?</p>
+<p>Let's zoom out even further. To use a consumer computer effectively, you're going to need an operating system. At one point in time, a computer's operating system wouldn't have a graphical user interface (GUI) at all -- it would instead open directly to terminal. Surely, there were at least a few people lamenting that kids these days didn't know how to use DIR or ATTRIB when the popular OS shifted from MS-DOS to Windows 1.0.</p>
+<h3>The Walled Garden</h3>
+<p>In the wise words of punk band The Dead Kennedys, &quot;Give me convenience or give me death!&quot;</p>
 
   </section>
   
@@ -135,7 +132,7 @@
 
 &middot;
 <strong>Site last built:</strong>
-<time class="fmt-date" datetime="2026-11-19T18:42:27.056Z">2026-11-19T18:42:27.056Z</time>
+<time class="fmt-date" datetime="2026-12-10T21:10:50.733Z">2026-12-10T21:10:50.733Z</time>
 
 <is-land on:visible>
   <template data-island>
