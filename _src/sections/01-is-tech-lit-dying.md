@@ -1,5 +1,5 @@
 ---
-title: Is tech literacy dying?
+title: Is digital literacy dying?
 order: 1
 image: img/kidtech.jpg
 image_alt: A youth disassembling an Apple Monitor.
@@ -9,6 +9,6 @@ image_credit: Photo by Dave Michael, via Unsplash
 
  In 2001, a term was coined to describe the phenomenon of kids who have never known a world without personal computing as a part of their daily lives: The Digital Native. The generation of Digital Natives often includes people born in the early 1980s onwards. These kids witnessed exponential leaps in technology, transitioning from a shared family computer to high speed internet woven into everyday life. However, the Digital Natives described for the purposes of this guide includes Gen Z (born ~1997 to 2012) and Gen Alpha (born ~2013 to now). Youth within these timeframes still saw explosions in consumer technology, but they began their digital lives at a far further point than their Millennial counterparts. Essentially, these Digital Natives had their entire childhoods to explore their computers and phones.
 
-	So why, then, are kids coming into their computer classes not knowing how a folder structure functions? Or how to troubleshoot an error without calling the whole machine broken? It seems odd that the generations where technological functions were a language they learned early lack basic computer skills. 
+	So why, then, are young adults coming into their computer-based classes not knowing how a folder structure functions? Or how to troubleshoot an error without calling the whole machine broken? It seems odd that the generations where technological functions were a language they learned early lack basic computer skills. 
 Is the Digital Native a purely mythical figure? Is it one that existed for a blip of time, before sputtering out into extinction? If so, why?
-Or, if you prefer your hypothetical questions blunt: are we getting stupider?
+Or, if you prefer your hypothetical questions blunt: **are the kids getting stupider?**

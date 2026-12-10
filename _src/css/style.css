@@ -1,5 +1,11 @@
+body{
+ background-color: #FCF0DA;
+}
+h1{
+  text-align:center;
+}
 h2 {
-    color: #ff5733;
+    color: #2b2827;
 }
 img {
     height: 300px;
@@ -29,4 +35,20 @@ img {
 }
 .hidden{
   display: none;
+}
+main{
+  max-width: 80ch;
+  margin: 0 auto;
+  text-align: left;
+}
+section{
+  border: 2px solid #2b2827;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 1em;
+  background-color: #F2C46A;
+
+}
+p{
+  color: #2b2827;
 }
