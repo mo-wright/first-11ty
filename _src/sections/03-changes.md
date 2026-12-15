@@ -12,10 +12,6 @@ If you're in the tech space, your immediate argument may be: "Well, obviously, e
 
 Take the video game modding example from earlier, too. Even as recently as eleven years ago, a young gamer wanting to download a mod would go online and download a zipped directory straight from a blue "Click Here!" link. Dangerous? Maybe. Nowadays, programs like CurseForge exist, where the player simply browses for whatever mod strikes their fancy and clicks a button for an auto-install directly into the relevant game's Mods directory. Who needs to learn how to troubleshoot your mods if a program does it for you? Why would you bother learning how to tweak some internal values when you can just search for something better fitting what you want?
 
-Let's zoom out even further. To use a consumer computer effectively, you're going to need an operating system. At one point in time, a computer's operating system wouldn't have a graphical user interface (GUI) at all — it would instead open directly to terminal. Surely, there were at least a few people lamenting that kids these days didn't know how to use DIR or ATTRIB when the popular OS shifted from MS-DOS to Windows 1.0.
+Let's zoom out even further. To use a consumer computer effectively, you're going to need an operating system. At one point in time, a computer's operating system wouldn't have a graphical user interface (GUI) at all — it would instead open directly to terminal. Surely, there were at least a few people lamenting that kids these days didn't know how to use DIR or ATTRIB when the popular OS shifted from MS-DOS to Windows 1.0. Using your operating system, which is essentially your introduction to your personal computer (being your railway to each program), has become easier and has eliminated the **need** for many formerly basic computer literacy functions.
 
-GUIdebook provides a gallery of
-
-### The Walled Garden
-
-In the wise words of punk band The Dead Kennedys, "Give me convenience or give me death!"
+<a href ="https://guidebookgallery.org/guis/windows/"> For some proof, GUIdebook provides one of the best galleries of operating system visuals and the menus they contain. Take a look and see how much easier it is to navigate something like Windows Vista compared to Windows 1.0.</a>

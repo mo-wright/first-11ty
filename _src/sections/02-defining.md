@@ -3,7 +3,9 @@ title: The Kids are Getting Stupider
 order: 2
 ---
 
-The skills being alluded to previously, the ability to troubleshoot and work with a computer or other device , all fall under the umbrella of “tech literacy”. The International Association for the Evaluation of Educational Achievement, or IEA, puts out a report every five years measuring the digital literacy rates of eighth graders. By IEA’s metrics, digital literacy can be separated into two categories:
+The skills being alluded to previously, the ability to troubleshoot and work with a computer or other device , all fall under the umbrella of “tech literacy”. The International Association for the Evaluation of Educational Achievement, or IEA, puts out a report every five years measuring the digital literacy rates of eighth graders. <a href="https://www.iea.nl/publications/icils-2023-international-report"> Take a look for yourself if you have a chance. The IEA is kind enough to make all of their reports available for free.</a> 
+
+By IEA’s metrics, digital literacy can be separated into two categories:
 - Computer and Information Literacy (CIL)
     - “Understanding computer use, gathering information, producing information, and digital communication.”
     - *(For our purposes, CIL is the literacy we want to look into the most.)*
