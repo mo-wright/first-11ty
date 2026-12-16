@@ -1,5 +1,8 @@
 ---
 title: The Kids are Getting Stupider
+image: img/offload.png
+image_alt: An illustration of a stylized person throwing their brain out of their head.
+image_credit: Illustration by Emilio Agra, via Cartoon Movement
 order: 2
 ---
 

@@ -1,7 +1,7 @@
 [
-  { "year": 1980, "text": "This is what will appear for 1980." },
-  { "year": 1990, "text": "This is what will appear for 1990." },
-  { "year": 2000, "text": "This is what will appear for 2000." },
-  { "year": 2010, "text": "This is what will appear for 2010." },
-  { "year": 2020, "text": "This is what will appear for 2020." }
+  { "year": 1980, "text": " Command line comptuer navigation. Coding in BASIC and/or Pascal. Manual debugging without an IDE. Booting and saving with floppy discs instead of an internal drive." },
+  { "year": 1990, "text": "AT commands to use dial-up and cellular modems for connecting to the internet. Routine disk maintenance to keep a hard drive functional. Saving files in specific directories without the existence of a dedicated Documents folder. Installing codecs for the first CD-ROM programs. Coding in Visual Basic and Perl." },
+  { "year": 2000, "text": "Homerow touch typing. Proficiency in the first wave of Microsoft Office Suite programs. Managing router-based internet connection. Internet safety. Manual updating of software and hardware. Coding in Pyhton and JavaScript." },
+  { "year": 2010, "text": "Navigating and organizing cloud-based storage. Mobile device literacy and touchscreen UI proficiency. Filtering of untrustworthy vs trustworthy information on the now algorithmic internet. Cross-device syncing." },
+  { "year": 2020, "text": "Identifying AI-generated content. Effective AI prompting (arguably!). Managing personal information and privacy in an age of computer tracking. Management of Bluetooth devices. New technologies yet to be seen..." }
 ]

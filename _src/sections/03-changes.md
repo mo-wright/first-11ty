@@ -1,5 +1,8 @@
 ---
 title: The Kids Aren't Getting Stupider?
+image: img/powerWindows.jpg
+image_alt: A Microsoft Windows advertisement featuring a box monitor, mouse, and floppy disc.
+image_credit: PC Magazine (1985)
 order: 3
 ---
 

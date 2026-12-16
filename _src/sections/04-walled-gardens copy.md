@@ -1,5 +1,8 @@
 ---
 title: The Walled Garden
+image: img/garden.jpg
+image_alt: A Microsoft Windows advertisement featuring a box monitor, mouse, and floppy disc.
+image_credit: Photo by Annie Spratt, via Unsplash
 order: 4
 ---
 In the wise words of punk band The Dead Kennedys, "Give me convenience or give me death!" We're not quite dead yet, so we can assume that things have gotten awfully convenient. Convenience, though, comes at a cost.
