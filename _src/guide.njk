@@ -1,21 +1,18 @@
 ---
-title: Is Tech Literacy Dead?
+title: Is Digital Literacy Dead?
 layout: base.njk
 permalink: guide.html
 ---
 {% set sections = collections.section | sort(false, false, "data.order") %}
+   <h1>{{ title }}</h1>
 
-<main>
-  <h1>{{ title }}</h1>
-
-  <nav aria-label="Guide sections">
-    <ul>
+  <nav id="guideNav" aria-label="Guide sections">
     {% for section in sections %}
-      <li><a href="#{{ section.data.title | slugify }}">{{ section.data.title }}</a></li>
+      <a href="#{{ section.data.title | slugify }}">{{ section.data.title }}</a></li>
     {% endfor %}
-    </ul>
   </nav>
 
+<main>
   {% for section in sections %}
   <section id="{{ section.data.title | slugify }}">
     <h2>{{ section.data.title }}</h2>
@@ -29,5 +26,5 @@ permalink: guide.html
     {% endif %}
     {{ section.templateContent | safe }}
   </section>
-  {% endfor %}
+  <div id="footer">{% endfor %}</div>
 </main>

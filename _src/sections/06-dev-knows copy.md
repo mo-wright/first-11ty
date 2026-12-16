@@ -4,7 +4,7 @@ order: 6
 ---
 <input type="range" id="timeline" name="Year" min="1980" max="2020" value="1980" step="10">
 <p id="decade">1980</p>
-<button id="tableToggle">View as Table</button>
+<div id="buttonDiv"><button id="tableToggle">View as Table</button></div>
 <table id="decadeTable" class="hidden">
 <thead>
 <tr><th>Decade</th><th>Skills</th></tr>

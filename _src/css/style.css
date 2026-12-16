@@ -1,8 +1,19 @@
 body{
- background-color: #FCF0DA;
+ background-color: #FFE3BB;
+ font-family: Verdana, sans-serif
 }
+
+a{
+  color: #015c59
+}
+a:visited {
+  color: #FF4F0F;
+}
+
 h1{
   text-align:center;
+  color: #2b2827;
+
 }
 h2 {
     color: #2b2827;
@@ -32,6 +43,7 @@ img {
 .topic figure img {
   width: 100%;
   margin: 0;
+  outline:3px solid #FF4F0F;
 }
 .hidden{
   display: none;
@@ -46,9 +58,89 @@ section{
   padding: 20px;
   border-radius: 12px;
   margin-bottom: 1em;
-  background-color: #F2C46A;
+  background-color: #FFA673;
+  color: #2b2827
 
 }
 p{
+  color: hsl(15, 5%, 16%);
+}
+li{
+  color: hsl(15, 5%, 16%);
+}
+
+
+/* slider */
+#timeline {
+  -webkit-appearance: none;  /* Override default CSS styles */
+  appearance: none;
+  width: 100%;
+  height: 100px;
+  background: #d3d3d3;
+  outline: none;
+}
+
+
+#timeline::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100px;
+  height: 100px;
+  background: #03A6A1;
+  cursor: pointer;
+}
+
+#timeline::-moz-range-thumb {
+  width: 100px;
+  height: 100px;
+  background: #03A6A1;
+  cursor: pointer;
+}
+#decade{
+  text-align:center;
+  font-size:4em;
+  margin:0.25em;
+}
+#buttonDiv{
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+}
+#tableToggle{
+  background-color:#2b2827;
+  outline: none;
+  font-family: Verdana, sans-serif;
+  color:#f2f2f2;
+  border:none;
+  padding:10px;
+  font-size:1.5em;
+}
+#tableToggle:hover{
+  background-color:#03A6A1;
+  color:#2b2827;
+  transition-duration: 0.3s;
+}
+#guideNav {
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  background-color: #2b2827;
+  margin-bottom: 1.5em;
+}
+
+
+#guideNav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+  font-size: 0.9em;
+}
+
+#guideNav a:hover {
+  background-color: #03A6A1;
   color: #2b2827;
+  transition-duration: 0.3s;
 }
